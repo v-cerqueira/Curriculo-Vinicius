@@ -1,55 +1,42 @@
-# Currículo — Vinícius Cerqueira
+# Portfólio profissional — Vinicius Cerqueira
 
-**Currículo e portfólio** de Vinícius Cerqueira — projetos, tecnologias e instruções para rodar localmente.
+Aplicação web para apresentar minha trajetória, competências e projetos em Dados, Automação e Desenvolvimento.
 
----
+## Tecnologias
 
-## Sobre
-Sou desenvolvedor focado em aplicações web modernas — este repositório contém o código do meu portfólio pessoal e currículo online. Aqui você encontra o site construído com ferramentas modernas para demonstrar projetos, habilidades e formas de contato.
+React, TypeScript, Vite, Tailwind CSS e Express. O projeto usa pnpm e mantém um patch de dependência em `patches/`.
 
-## Destaques
-- Tecnologias principais: **React**, **TypeScript**, **Vite**, **Tailwind CSS**, **Node/Express**. 🔧
-- Arquitetura: SPA com rotas simples, componentes reutilizáveis e foco em performance.
-- Conteúdo: páginas de apresentação, seções de projetos, habilidades e contato.
+## Como executar
 
-## Como executar (desenvolvimento)
-1. Instale dependências (recomendo `pnpm`):
+Com Node.js compatível com as dependências e pnpm instalado:
 
 ```bash
-# usando pnpm (recomendado)
 pnpm install
 pnpm dev
-
-# ou com npx se não tiver pnpm global
-npx pnpm@latest install
-npx -y vite --host
 ```
 
-2. Abra http://localhost:3000/ no navegador.
+Abra o endereço informado pelo Vite no terminal.
 
-## Build para produção
-```bash
-pnpm build
-pnpm start
-```
+## Comandos disponíveis
 
-> Observação: se `pnpm` não estiver disponível, você pode instalar via `npm i -g pnpm` ou usar `npx` como mostrado acima.
+| Comando | Finalidade |
+| --- | --- |
+| `pnpm dev` | Servidor de desenvolvimento |
+| `pnpm check` | Verificação de tipos TypeScript |
+| `pnpm build` | Build do frontend e do servidor |
+| `pnpm start` | Execução do servidor compilado em ambiente de produção |
+| `pnpm preview` | Prévia do frontend com Vite |
+| `pnpm format` | Formatação com Prettier |
 
-## Deploy
-Recomendo utilizar **Vercel** ou **Netlify** para deploy automático a partir do branch `main`. O projeto já contém configuração simples de build (`vite build`) e `dist` para publicação.
+## Estrutura
 
-## Contato
-- **Nome:** Vinícius Cerqueira
-- **Email:** vcerqueiraads@gmail.com
+- `client/`: interface web.
+- `server/`: servidor Express.
+- `shared/`: código compartilhado.
+- `patches/`: ajustes de dependências aplicados pelo pnpm.
 
-## Licença
-Este repositório está licenciado como **MIT**. Veja `package.json` para detalhes.
+## Navegação
 
----
+[Catálogo dos meus projetos](https://github.com/v-cerqueira/vcerqueira/blob/main/PORTFOLIO.md) · [LinkedIn](https://www.linkedin.com/in/vinicius-cerqueira-engenharia-ia/)
 
-Se quiser, posso:
-- adicionar badges (build / license),
-- criar um `README` com seções mais completas (experiência, certificações, links para projetos),
-- configurar deploy automático no Vercel.
-
-Me diga qual próximo passo prefere. 🚀
+A documentação descreve os scripts existentes; build e execução não foram validados nesta revisão.
